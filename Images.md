@@ -1,3 +1,6 @@
+PCB design:
+![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PCB%20design.png)
+
 PCB, copper side, track cut:
 ![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg)
 
