@@ -4,3 +4,5 @@ The PicoScope is composed of:
 * Python code running on the PC.
 
 The combination provides a two-channel simple oscilloscope with an approximate 200 KHz bandwidth in ETS mode.
+
+Circuit, PCB design and prototype images [here](https://github.com/AV-Martinez/PicoScope/wiki/Images).
