@@ -1,0 +1,6 @@
+The PicoScope is composed of:
+
+* ArduinoCore Code running on the RP2040.
+* Python code running on the PC.
+
+The combination provides a two-channel simple oscilloscope with an approximate 200 KHz bandwidth in ETS mode.
