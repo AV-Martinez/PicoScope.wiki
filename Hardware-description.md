@@ -42,7 +42,13 @@ The following pictures show some construction steps:
 
 <a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg" width=300></a>
 
-* Initial perfboard with tracks cut: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg)
-* Component-side connections: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg)
-* Ready for ICs: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg)
-* Built prototype: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg) [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg) [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg)
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg" width=300></a>
+
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg" width=300></a>
+
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg" width=300></a>
+
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg" width=300></a>
+
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg" width=300></a>
+
