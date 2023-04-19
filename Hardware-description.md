@@ -6,7 +6,12 @@ The AD9833 allows the generation of sine, triangle and square signals with a wid
 
 ## Input stage
 
-The input stage consists of a compensated attenuator which allows signals of more than 3.3 volts (maximum allowed by the RP2040 ADC circuitry) to be analyzed. The maximum allowed input signal is 5 Volts.
+The input stage consists of a buffered compensated attenuator which allows signals of more than 3.3 volts (maximum allowed by the RP2040 ADC circuitry) to be analyzed. The maximum allowed input signal is 5 Volts.
+
+Compensated attenuators are described at length here: [https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html](https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html). 
+
+* The input resistors are chosen as a compromise between an input impedance of 1 Mohm and a proper attenuation of a 5 V signal (max allowed).
+* The capacitors are chosen for proper under / over compensation balance across the frequency bandwidth. C1 value was determined experimentally.
 
 ![Input stage](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Input%20stage%20scheme.png)
 
