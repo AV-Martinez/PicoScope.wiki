@@ -26,6 +26,14 @@ Note that the voltage follower is powered at 5V (which is available in the RP204
 
 ## Construction
 
+The RP2040 is a Raspberry Pi Pico Zero breakout board. Not all the available pins are used.
+
 The input/output connectors are built around standard 3.5mm audio jacks. They are smaller, cheaper and more flexible to use than the normal BNC connectors typically found in oscilloscopes. No signal degradation is observed at the working frequencies for using audio jacks.
 
-The prototype is built using universal perfboard and housed in a plastic case.
+The prototype is built using universal perfboard with this design:
+
+![PCB design](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PCB%20design.png)
+
+The following pictures show some construction steps:
+
+![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg | width=100)
