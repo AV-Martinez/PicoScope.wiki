@@ -5,7 +5,7 @@ The PicoScope is a basic two-channel PC oscilloscope built around a Raspberry Pi
 
 A 200 KHz bandwidth is achievable in ETS mode.
 
-Hardware description
+[Hardware description](https://github.com/AV-Martinez/PicoScope/wiki/Hardware-description)
 
-Software description
+[Software description](https://github.com/AV-Martinez/PicoScope/wiki/Software-description)
 
