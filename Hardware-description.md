@@ -12,6 +12,8 @@ The input stage consists of a compensated attenuator which allows signals of mor
 
 ## Triggering circuit
 
+![Triggering circuit](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Trigger%20circuit%20scheme.png)
+
 ## Construction
 
 The input/output connectors are built around standard 3.5mm audio jacks. They are smaller, cheaper and more flexible to use than the normal BNC connectors typically found in oscilloscopes. No signal degradation is observed at the working frequencies for using audio jacks.
