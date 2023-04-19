@@ -22,6 +22,10 @@ Note that the voltage follower is powered at 5V (which is available in the RP204
 
 ## Triggering circuit
 
+The triggering circuit monitors the signal entering the RP2040's ADC to detect a pass through the average level. The average level calculator is built around an LM385 voltage follower which separates the signal from the RC averaging circuit.
+
+The output of the averaging circuit is continuously compared with the input signal by the LM 311 comparator, eventually generating a change in the level which is fed to an RP2040 input pin ("trigger pin").
+
 ![Triggering circuit](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Trigger%20circuit%20scheme.png)
 
 ## Construction
