@@ -10,8 +10,11 @@ The input stage consists of a buffered compensated attenuator which allows signa
 
 Compensated attenuators are described at length here: [https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html](https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html). 
 
-* The input resistors are chosen as a compromise between an input impedance of 1 Mohm and a proper attenuation of a 5 V signal (max allowed).
+* The input resistors are chosen as a compromise between an input impedance of 1 Mohm and a proper attenuation of a 5V signal (max allowed).
 * The capacitors are chosen for proper under / over compensation balance across the frequency bandwidth. C1 value was determined experimentally.
+* The Schottky diodes provide additional overvoltage protection.
+
+Note that the voltage follower is powered at 5V (which is available in the Pico Zero RP2040 breakout board). When powered at 5V, the output of the LM358 is limited to 3.5V, which won't fry RP2040's ADC. 
 
 ![Input stage](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Input%20stage%20scheme.png)
 
