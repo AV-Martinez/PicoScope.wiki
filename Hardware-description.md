@@ -8,6 +8,8 @@ The AD9833 allows the generation of sine, triangle and square signals with a wid
 
 The input stage consists of a compensated attenuator which allows signals of more than 3.3 volts (maximum allowed by the RP2040 ADC circuitry) to be analyzed. The maximum allowed input signal is 5 Volts.
 
+![Input stage](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Input%20stage%20scheme.png)
+
 ## Triggering circuit
 
 ## Construction
