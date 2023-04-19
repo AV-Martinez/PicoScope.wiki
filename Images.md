@@ -1,8 +1,8 @@
 Input stage:
-![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Input%20stage.png)
+![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Input%20stage%20scheme.png)
 
 Trigger circuit:
-![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Trigger%20circuit.png)
+![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Circuit%20-%20Trigger%20circuit%20scheme.png)
 
 PCB design:
 ![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PCB%20design.png)
