@@ -36,4 +36,7 @@ The prototype is built using universal perfboard with this design:
 
 The following pictures show some construction steps:
 
-![](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg | width=100)
+* Initial perfboard with tracks cut: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg)
+* Component-side connections: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg)
+* Ready for ICs: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg)
+* Built prototype: [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg) [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg) [Link](https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg)
