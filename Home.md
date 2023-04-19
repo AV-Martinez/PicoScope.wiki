@@ -1,8 +1,11 @@
-The PicoScope is composed of:
+The PicoScope is a basic two-channel PC oscilloscope built around a Raspberry Pi Pico (RP2040) microcontroller.
 
-* Arduino-Pico core code running on the RP2040.
-* Python code running on the PC.
+* The PC side is Pyhton code.
+* The RP2040 is programmed using the Arduino-Pico core.
 
-The combination provides a two-channel simple oscilloscope with an approximate 200 KHz bandwidth in ETS mode.
+A 200 KHz bandwidth is achievable in ETS mode.
 
-Circuit, PCB design and prototype images [here](https://github.com/AV-Martinez/PicoScope/wiki/Images).
+Hardware description
+
+Software description
+
