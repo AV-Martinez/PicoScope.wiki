@@ -10,7 +10,7 @@ The input stage consists of a buffered compensated attenuator which allows signa
 
 Compensated attenuators are described at length here: [https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html](https://www.analog.com/en/analog-dialogue/studentzone/studentzone-november-2018.html). 
 
-* The input resistors are chosen as a compromise between an input impedance of 1 Mohm and a proper attenuation of a 5V signal (max allowed).
+* The input resistors are chosen as a compromise between an input impedance of 1 MOhm and a proper attenuation of a 5V signal (max allowed).
 * The capacitors are chosen for proper under / over compensation balance across the frequency bandwidth. C1 value was determined experimentally.
 * The Schottky diodes provide additional overvoltage protection.
 
