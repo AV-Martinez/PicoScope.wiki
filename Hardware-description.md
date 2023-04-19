@@ -1,15 +1,17 @@
-# Function generator
+## Function generator
 
 In addition to the oscilloscope function itself, the PicoScope includes a signal generator, mostly built around an AD9833 chip. This is used for calibration and testing purposes, and also has value by itself as a function generator.
 
 The AD9833 allows the generation of sine, triangle and square signals with a wide frequency spectrum, but the duty cycle of the square signal cannot be modified. To work around this, a PWM signal derived from the RP2040 itself can be output on the same connector.
 
-# Input stage
+## Input stage
 
 The input stage consists of a compensated attenuator which allows signals of more than 3.3 volts (maximum allowed by the RP2040 ADC circuitry) to be analyzed. The maximum allowed input signal is 5 Volts.
 
-# Triggering circuit
+## Triggering circuit
 
-# Connectors
+## Construction
 
 The input/output connectors are built around standard 3.5mm audio jacks. They are smaller, cheaper and more flexible to use than the normal BNC connectors typically found in oscilloscopes. No signal degradation is observed at the working frequencies for using audio jacks.
+
+The prototype is built using universal perfboard and housed in a plastic case.
