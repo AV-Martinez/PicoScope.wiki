@@ -6,5 +6,12 @@ Download the Python code to any folder and type <code>python PicoScope.py</code>
 
 On the first execution, a PicoScope.ini file will be created. Note that, when using the oscilloscope for the first time, a message will warn about the lack of calibration. Calibration consists of feeding a variable frequency signal of known amplitude into each channel and understanding how the amplitude varies across the frequency range. 
 
+![Main window](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20Main.png)
+
+![Settings window](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20Settings.png)
+
+![Function Generator](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20FuncGen.png)
+
+![Oscilloscope](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20Osc.png)
 
 ## RP2040 side
