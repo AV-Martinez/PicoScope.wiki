@@ -16,7 +16,7 @@ On the first execution, a PicoScope.ini file will be created. Note that, when us
 
 Operation notes:
 * The measured frequency will vary from green to red depending on the quality of the measurement.
-* The ETS mode is only available for horizontal divisions less or equal to 50 us.
+* The ETS mode is only available for horizontal divisions less than 50 us.
 * In ETS mode, only one channel can be displayed at a time.
 
 ## RP2040 side
