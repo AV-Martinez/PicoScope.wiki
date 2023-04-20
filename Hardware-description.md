@@ -30,7 +30,10 @@ The output of the averaging circuit is continuously compared with the input sign
 
 ## Construction
 
-The RP2040 is a Raspberry Pi Pico Zero breakout board. Not all the available pins are used.
+The RP2040 is a Raspberry Pi Pico Zero breakout board. A total of 4 pins are used to connect LEDs to show:
+
+* General activity (i.e. when commands are received from the Python code), located at the top of the box.
+* Signal expected (oscilloscope channels) or available (function generator), located at the jacks panel.
 
 The input/output connectors are built around standard 3.5mm audio jacks. They are smaller, cheaper and more flexible to use than the normal BNC connectors typically found in oscilloscopes. No signal degradation is observed at the working frequencies for using audio jacks.
 
@@ -40,15 +43,15 @@ The prototype is built using universal perfboard with this design:
 
 The following pictures show some construction steps:
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board0.jpg" width=400></a>
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board1.jpg" width=400></a>
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Board2.jpg" width=400></a>
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box0.jpg" width=400></a>
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box1.jpg" width=400></a>
 
-<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg" width=300></a>
+<a href="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg"><img src="https://github.com/AV-Martinez/PicoScope/blob/main/Images/Box2.jpg" width=400></a>
 
