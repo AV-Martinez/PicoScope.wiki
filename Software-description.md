@@ -15,3 +15,8 @@ On the first execution, a PicoScope.ini file will be created. Note that, when us
 ![Oscilloscope](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20Osc.png)
 
 ## RP2040 side
+
+Download the files in the Arduino code folder to a <code>PicoScope</code> folder in your sketchbook path. 
+
+The NeoPixel in the Raspberry Pico Zero breakout board is controlled using the Adafruit NeoPixel library. This library has been deployed as part of the overall code to avoid the dependency in the Arduino environment.
+
