@@ -3,6 +3,7 @@
 In addition to the oscilloscope function itself, the PicoScope includes a signal generator, mostly built around an AD9833 chip. This is used for calibration and testing purposes, and also has value by itself as a function generator.
 
 This is the used breakout:
+
 ![AD9833](https://github.com/AV-Martinez/PicoScope/blob/main/Images/AD9833.png)
 
 The AD9833 allows the generation of sine, triangle and square signals with a wide frequency spectrum, but the duty cycle of the square signal cannot be modified. To work around this, a PWM signal derived from the RP2040 itself can be output on the same connector.
