@@ -20,3 +20,5 @@ Download the files in the Arduino code folder to a <code>PicoScope</code> folder
 
 The NeoPixel in the Raspberry Pico Zero breakout board is controlled using the Adafruit NeoPixel library. This library has been deployed as part of the overall code to avoid the dependency in the Arduino environment.
 
+<b>Important note:</b> The CPU frequency must be adjusted to 250 MHz before compilation and upload. This is critical for the ETS mode to work properly, since it is based on precise timing that can only be accomplished by executing a specific number of <code>nop</code> instructions.
+
