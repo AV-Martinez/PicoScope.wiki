@@ -34,7 +34,11 @@ The output of the averaging circuit is continuously compared with the input sign
 
 ## Construction
 
-The RP2040 is a Raspberry Pi Pico Zero breakout board. A total of 4 pins are used to connect LEDs to show:
+A Raspberry Pi Pico Zero breakout board was used for construction:
+
+![Raspberry Pi Pico Zero](https://github.com/AV-Martinez/PicoScope/blob/main/Images/RaspberryPiPicoZero.png)
+
+In addition to the pins devoted to capture trigger and analog signals, four additional pins are used to connect LEDs to show:
 
 * General activity (i.e. when commands are received from the Python code), located at the top of the box.
 * Signal expected (oscilloscope channels) or available (function generator), located at the jacks panel.
