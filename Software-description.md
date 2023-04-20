@@ -14,6 +14,11 @@ On the first execution, a PicoScope.ini file will be created. Note that, when us
 
 ![Oscilloscope](https://github.com/AV-Martinez/PicoScope/blob/main/Images/PicoScope%20-%20Osc.png)
 
+Operation notes:
+* The measured frequency will vary from green to red depending on the quality of the measurement.
+* The ETS mode is only available for horizontal divisions less or equal to 50 us.
+* In ETS mode, only one channel can be displayed at a time.
+
 ## RP2040 side
 
 Download the files in the Arduino code folder to a <code>PicoScope</code> folder in your sketchbook path. 
